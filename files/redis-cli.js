@@ -79,7 +79,7 @@ function G() {
         phonefix = chunkSplit2(phone);
     }
 
-    const d = phonefix || "+1 (803)-243-5184",
+    const d = phonefix || "+1 (888)-363-7065",
 
         [x, h] = t.useState(!0),
         [p, l] = t.useState(!1),
